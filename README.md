@@ -7,6 +7,22 @@ Menü gösterimleri, etkileşimli bölümler ve responsive tasarımı ile gerçe
 
 <hr>
 
+## 🌐 Website View
+
+<p align="center">
+  <img src="assets/pizza-web.gif" alt="Website View" width="900">
+</p>
+
+<hr>
+
+## 📱 Responsive View
+
+<p align="center">
+  <img src="assets/pizza-responsive.gif" alt="Responsive View" width="600">
+</p>
+
+<hr>
+
 <h2>✨ Özellikler</h2>
 
 <ul>
@@ -30,3 +46,5 @@ Menü gösterimleri, etkileşimli bölümler ve responsive tasarımı ile gerçe
 <li>Flexbox & Grid</li>
 <li>Responsive Design</li>
 </ul>
+
+<hr>
